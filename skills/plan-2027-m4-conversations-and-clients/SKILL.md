@@ -44,7 +44,7 @@ Pick a stage, and set a weekly outreach number:
 
 These are rough guides, not promises.
 
-Four numbers: real talks this week; real talks in the last 90 days; inbound share (of those 90 days, how many started with the person looking them up); signed (of the talks that ended, how many signed). Year one, inbound near zero is normal. They want to see it climb.
+Four numbers: real talks this week; real talks in the last 90 days; inbound share (of those 90 days, how many started with the person looking them up); client rate (of the talks that ended, how many became clients). Year one, inbound near zero is normal. They want to see it climb.
 
 ## Box 4.4: The eight questions
 

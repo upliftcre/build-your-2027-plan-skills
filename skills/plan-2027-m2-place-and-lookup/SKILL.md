@@ -58,9 +58,9 @@ Write what came back for each. If an AI tool hedged ("I don't have specific info
 Then score five parts, 20 points each, 100 total:
 
 - **Same person:** one name, one firm, one market, everywhere. Old profiles from old firms are the usual problem.
-- **Your claim:** their market stated where a machine can read it, not buried in a paragraph.
+- **Easy for a machine to read:** their market and work stated where a machine can read them, not buried in a paragraph.
 - **Proof:** case studies, market reports and real analysis a stranger could find and quote. Social posts don't count.
-- **Your place:** could a machine say which place they own without guessing?
+- **Tied to a place:** could a machine say which place they own without guessing?
 - **Fresh:** anything updated this quarter?
 
 Score from the evidence you saw. If you're unsure, give the lower score and say why.

@@ -77,7 +77,7 @@ One useful, dated page a month, on a page they control: a case study, their read
 ## Homework before Module 4
 
 Remind them:
-1. Draft the letter to the first ten owners. Mail them this week.
+1. Draft the letter to the first ten owners. Mail them after the check in box 4.2.
 2. Make the two testimonial asks.
 3. Log every real business conversation: the date, who, and how it started.
 

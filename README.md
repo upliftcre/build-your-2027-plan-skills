@@ -1,6 +1,6 @@
 # Build Your 2027 Plan: AI skills
 
-Five optional AI skills for the *Build Your 2027 Plan* workshop by Jason Blackburn, for commercial real estate agents. One skill for each module. Each one walks you through the same workbook boxes as the video. It asks you the questions, does the math with you and checks your work.
+Five optional AI skills for the *Build Your 2027 Plan* workshop by Jason Blackburn, for commercial real estate agents. One skill for each module. Each one walks you through the same workbook boxes as the lessons. It asks you the questions, does the math with you and checks your work.
 
 You don't need them. A pen and the workbook are enough.
 
@@ -46,7 +46,6 @@ Your workspace admin controls whether you can upload skills. If you don't see th
 
 - **Keep confidential client details out.** Use initials, not names. Use a range, not a price or rent, unless your client gave written OK.
 - **Your numbers only.** The skills don't make up numbers. If one is missing, they ask you. If you guess, they mark it G.
-- **They don't replace your broker.** For anything about agency, fee agreements, advertising rules or disclosures, check with your broker.
 - **Nobody controls what AI tools say.** The Lookup Audit in Module 2 shows you what an owner finds today. No skill can promise what an AI tool will say tomorrow.
 
 ---
