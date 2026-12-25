@@ -36,7 +36,7 @@ Fifteen minutes, every Friday. Three questions:
 
 Paper that counts: a signed listing, rep or fee agreement in their brokerage's name, signed by the party who pays, and their written split with their broker. "We're good" on the phone doesn't count. An email about what someone intends doesn't count.
 
-Get: each deal, the date type, the date, moved or not, next step and who. Then the total dollars expected with no signed paper this quarter. Then a Friday day and time.
+Get: each deal, the date type, the date, moved or not, next step and who. Then the total dollars expected with no signed paper this quarter. For each one, they write the one step that gets it on paper: send the agreement, schedule the conversation, or move it off the list and back to nurture. Then a Friday day and time.
 
 ## Box 5.2: The next closing week
 
@@ -49,7 +49,7 @@ The seven days:
 - **Closing day:** get the client's written OK for any outreach or publishing about the deal. Block two hours later that week. Put every post-closing date on the calendar.
 - **Days 1 to 2:** draft the case study while the numbers are exact. Ask for the testimonial.
 - **Days 2 to 4:** list everyone the deal touched. Make the call. Share nothing beyond what's public without the client's written OK.
-- **Days 5 to 7:** publish, with the client's written OK. Confirm the testimonial. Log the calls.
+- **Days 5 to 7:** publish, with the client's written OK. Confirm the testimonial. Log any conversation that came out of the calls.
 
 ## Box 5.3: The backward trace
 
@@ -64,11 +64,15 @@ Work the goal backward, one line at a time. Show the math.
 | E | Contracts needed | C ÷ D |
 | F | Sign rate: clients who got to a contract | % |
 | G | Clients needed | E ÷ F |
-| H | Client rate: real talks that became clients | % |
+| H | Client rate: of the real talks that ended one way or the other, the share that became clients | % |
 | I | Real talks needed this year | G ÷ H |
 | J | Real talks needed a month | I ÷ 12 |
 | K | Real talks a month in their log today | their log |
 | = | **The gap** | J − K |
+
+If one client brings them several contracts, like a landlord with a few spaces to lease, divide by their average contracts per client instead of line F. Count the clients who never got to a contract, too.
+
+Starting partway through the year? Before the math, they take what they've already closed off their goal. Then divide line I by the months they have left.
 
 If they have no closed deals yet: line C is the number of deals they planned on in box 1.2. Lines D to J stay blank until their log gives real rates. They hold the weekly number from box 4.3, and write "not yet" for talks needed and the gap on the one-page plan. Do not suggest a rate.
 

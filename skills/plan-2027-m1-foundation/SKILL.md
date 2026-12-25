@@ -41,9 +41,9 @@ Four levers, multiplied:
 > Your Thousand × deal rate × average deal size × your side's fee = goal GCI
 
 - **Your Thousand:** about 1,000 commercial properties in their place. They build the real list in Module 3. Ask for their count. If they haven't built it yet, use 1,000 and mark it G. If they mostly represent tenants, count tenants and occupiers in their place instead.
-- **Deal rate:** the share of the Thousand they will do a deal on this year. They pick it. Do not suggest a number. If they closed no deals last year, they take the number of deals they plan to close this year and divide it by their Thousand, marked G.
+- **Deal rate:** the share of the Thousand they will do a deal on this year. They pick it. Do not suggest a number. To start, they count the deals they closed last year in the area they work and divide by their Thousand, marked G. If they closed no deals last year, they take the number of deals they plan to close this year and divide it by their Thousand, marked G. Then they pick the rate they'll commit to. They check it against how many deals really happen in their place in a year. They can't do more deals than the market makes. If they can't get a count yet, they keep their guess, and come back to this after Module 2.
 - **Average deal size:** sale price, or total lease value. Lease value = total base rent over the first term, unless their fee schedule says otherwise.
-- **Your side's fee:** their side only, as a percent. If their side splits a fee with the other side, use their share.
+- **Your side's fee:** their side only, as a percent. If they share that fee with a team or a co-agent, they use only their share, here and in Module 5. Their split with their brokerage comes out later, when they check the floor.
 
 If they do sales and leases, run two lines and add them.
 
@@ -53,7 +53,7 @@ Then the floor: run the same math at **half** their deal rate. That is the floor
 
 This is a rough check, not tax advice. If tax is a real question, tell them to ask their tax preparer.
 
-Ask: does the take-home cover your life, plus a margin? Yes or no. If no, fix a lever before you change the goal.
+Ask: does the take-home cover your life, plus a margin? Yes or no. If no, fix a lever before you change the goal. If they're early in the business and no lever they can back up gets them there yet, they write down the gap and what covers it. They don't raise a number just to pass.
 
 Where to push: a deal ten times bigger is harder. It is not ten times harder. But there are fewer of them. Count them in their place.
 

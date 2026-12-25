@@ -37,12 +37,14 @@ If any answer is no, they go back to their one fix from Module 2 and their first
 
 ## Box 4.3: Where they are
 
-Pick a stage, and set a weekly outreach number:
+Pick a stage, and set a weekly outreach number. They count from when they started building their record, not from when they got into the business:
 - **Year one:** outreach carries the pipeline. Hold a weekly number, whatever the mood.
 - **Years two and three:** some calls start without a letter they sent. Log every one.
 - **Year three on:** fewer touches, bigger stakes, a better hit rate.
 
 These are rough guides, not promises.
+
+If they run 10 by 10 by 10, the weekly outreach number is fifty new letters a week. The emails and calls follow from those.
 
 Four numbers: real talks this week; real talks in the last 90 days; inbound share (of those 90 days, how many started with the person looking them up); client rate (of the talks that ended, how many became clients). Year one, inbound near zero is normal. They want to see it climb.
 
@@ -50,7 +52,7 @@ Four numbers: real talks this week; real talks in the last 90 days; inbound shar
 
 All eight must pass before they pursue. A missing answer is a fail for now. The answer exists. Go ask.
 
-1. **In your place:** is the property inside their Market Authority Sentence?
+1. **In your place:** is the property inside their Market Authority Sentence? If they wrote two sentences in Module 2, a place in either one counts.
 2. **A clear goal:** sell, lease up, refinance, buy, find space. Specific enough to act on? For a tenant: what size, where, and by what date?
 3. **A real deadline:** a loan coming due, a lease ending, a partner leaving. Who set the date? If nothing outside sets it, the prospect passes when they name a date themselves and something is costing them until then.
 4. **The signer:** can they talk to everyone who signs?
