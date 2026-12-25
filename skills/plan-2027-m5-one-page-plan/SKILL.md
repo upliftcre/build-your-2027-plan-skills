@@ -70,6 +70,8 @@ Work the goal backward, one line at a time. Show the math.
 | K | Real talks a month in their log today | their log |
 | = | **The gap** | J − K |
 
+If they have no closed deals yet: line C is the number of deals they planned on in box 1.2. Lines D to J stay blank until their log gives real rates. They hold the weekly number from box 4.3, and write "not yet" for talks needed and the gap on the one-page plan. Do not suggest a rate.
+
 Deals that close in 2027 often started with talks in 2026. A short month today shows up as a short quarter later.
 
 Then one lever. Only three exist:

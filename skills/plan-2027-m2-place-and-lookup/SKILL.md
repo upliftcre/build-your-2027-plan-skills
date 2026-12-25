@@ -31,7 +31,7 @@ Place first. Then, if needed, the property type. Test it four ways. All four mus
 
 1. **On a map.** Could a stranger find that place on a map? "The Southeast" is too big to prove.
 2. **Place leads.** Does the place come first? "Industrial in Southern California, mostly" fails twice: the type leads, and it hedges.
-3. **Out loud.** Would they say it to the biggest agent in that market, to his face?
+3. **Out loud.** Would they say it to the biggest agent in that market, to his face? If they are new to the business, ask it this way: would they tell the biggest agent there, to his face, that this is the market they are building their record in? A new agent keeps the sentence on the plan for now and tells people, "I work commercial real estate in [their place]."
 4. **No hedges.** No "mostly", "primarily" or "and surrounding areas".
 
 If they work two markets, write one sentence for each.

@@ -41,7 +41,7 @@ Four levers, multiplied:
 > Your Thousand × deal rate × average deal size × your side's fee = goal GCI
 
 - **Your Thousand:** about 1,000 commercial properties in their place. They build the real list in Module 3. Ask for their count. If they haven't built it yet, use 1,000 and mark it G. If they mostly represent tenants, count tenants and occupiers in their place instead.
-- **Deal rate:** the share of the Thousand they will do a deal on this year. They pick it. Do not suggest a number.
+- **Deal rate:** the share of the Thousand they will do a deal on this year. They pick it. Do not suggest a number. If they closed no deals last year, they take the number of deals they plan to close this year and divide it by their Thousand, marked G.
 - **Average deal size:** sale price, or total lease value. Lease value = total base rent over the first term, unless their fee schedule says otherwise.
 - **Your side's fee:** their side only, as a percent. If their side splits a fee with the other side, use their share.
 

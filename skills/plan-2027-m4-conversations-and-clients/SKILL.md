@@ -52,9 +52,9 @@ All eight must pass before they pursue. A missing answer is a fail for now. The 
 
 1. **In your place:** is the property inside their Market Authority Sentence?
 2. **A clear goal:** sell, lease up, refinance, buy, find space. Specific enough to act on? For a tenant: what size, where, and by what date?
-3. **A real deadline:** a loan coming due, a lease ending, a partner leaving. Who set the date?
+3. **A real deadline:** a loan coming due, a lease ending, a partner leaving. Who set the date? If nothing outside sets it, the prospect passes when they name a date themselves and something is costing them until then.
 4. **The signer:** can they talk to everyone who signs?
-5. **Just you:** a signed exclusive, or at least a signed fee agreement before they show anything. That is the workshop's standard. Their brokerage may set its own policy.
+5. **Just you:** will the prospect sign an exclusive with them? A clear yes passes for now, and they get it signed right after they deliver something useful. Nobody is a client until it's signed. With buyers and some landlords, at least a signed fee agreement before they show anything. That is the workshop's standard. Their brokerage may set its own policy.
 6. **A real price:** do the expectations fit the market today? On a lease, price means rent.
 7. **Real money:** a buyer or tenant can show it. A seller's price covers what he owes, with no lien, lawsuit or partner dispute in the way. A landlord has the TI and commission budget.
 8. **A real reason:** what does doing nothing for a year cost them?

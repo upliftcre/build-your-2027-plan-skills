@@ -23,11 +23,11 @@ They should have two things from the Module 2 homework: a list of every deal the
 
 The Thousand: about 1,000 commercial buildings inside their place. Columns: address, owner of record, property type, tax value, last sale date, notes.
 
-Help them pick a filter. Jason's starting filter is improved commercial property with at least $1 million in tax value. Land goes on its own list. The filter is theirs to choose.
+Help them pick a filter. Jason's starting filter is improved commercial property with at least $1 million in tax value. Land goes on its own list. The filter is theirs to choose. If their place holds far fewer than 1,000, they widen the place (the next town or county) and change the Market Authority Sentence to match. If they still come up short, they use the real count and put it in box 1.2. This is about the whole place, not one teammate's share of it.
 
-They don't build all 1,000 now. They pull the first fifty that fit and pick ten. Get: the filter, where the list lives, the date they pull the first fifty, the first ten, the start date, and one protected hour every weekday morning.
+They don't build all 1,000 now. They pull the first fifty that fit and pick ten. If another firm has a building listed right now for the same work they do, they skip it, leave it on the Thousand with a note, and come back when the listing ends. Get: the filter, where the list lives, the date they pull the first fifty, the first ten, the start date, and one protected hour every weekday morning.
 
-**10 by 10 by 10:** ten letters, ten emails, ten calls, every weekday morning. It is three steps of one sequence over three weeks, not thirty new owners a day.
+**10 by 10 by 10:** ten letters, ten emails, ten calls, every weekday morning. It is three steps of one sequence over three weeks, not thirty new owners a day. On a team, they split the list by owner before anybody mails, so each owner hears from one teammate. In box 1.2 each agent counts only the buildings whose owners are theirs.
 
 - Week 1, letter: their building at the top, then five things from their market report and what those mean for that owner. Hand-addressed and signed.
 - Week 2, email to the same ten.
